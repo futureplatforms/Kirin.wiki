@@ -4,9 +4,9 @@ This will be an on-going source of information for developing with Kirin.
 
 Install Guides
 --------------
- * [Mac OSX](Kirin-Set-Up-OS-X)
+ * [Mac OSX](wiki/Kirin-Set-Up-OS-X)
 
 Demo guides
 -----------
  * Hello Kirin 
-   * [Hello Kirin on Android](Developing-for-Android-with-KirinJS)
+   * [Hello Kirin on Android](wikiDeveloping-for-Android-with-KirinJS)
