@@ -2,7 +2,7 @@ This is a step by step guide to get developing for Android with KirinJS.
 
 Firstly you need to pull KirinJS from the git repo (See the relevant page below on how to do this):
 
-<Insert OS X Setup Guide>
+https://github.com/KirinJS/Kirin/wiki/Kirin-Set-Up-OS-X
 <Insert Windows Setup Guide>
 <Insert Linux Setup Guide>
 
