@@ -9,4 +9,4 @@ Install Guides
 Demo guides
 -----------
  * Hello Kirin 
-   * [Hello Kirin on Android](wikiDeveloping-for-Android-with-KirinJS)
+   * [Hello Kirin on Android](wiki/Developing-for-Android-with-KirinJS)
