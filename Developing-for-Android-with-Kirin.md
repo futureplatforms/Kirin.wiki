@@ -1,14 +1,14 @@
-This is a step by step guide to get developing for Android with KirinJS.
+This is a step by step guide to get developing for Android with Kirin.
 
-Firstly you need to pull KirinJS from the git repo (See the relevant page below on how to do this):
+Firstly you need to pull Kirin from the git repo (See the relevant page below on how to do this):
 
- * [Install on OSX](https://github.com/KirinJS/Kirin/wiki/Kirin-Set-Up-OS-X)
+ * [Install on OSX](Kirin-Set-Up-OS-X)
  * Install on Windows
  * Install on Linux
 
-Once you've followed the appropriate guide above, start by importing some of the relevant KirinJS library projects:
+Once you've followed the appropriate guide above, start by importing some of the relevant Kirin library projects:
 
-`Eclipse > File > Import > Existing Project into Workspace > Select root folder > [Select the root folder of KirinJS]`
+`Eclipse > File > Import > Existing Project into Workspace > Select root folder > [Select the root folder of Kirin]`
 
 Then from the list of projects import "Kirin-lib", "Kirin-Javascript" & "Facebook-SDK".
 
@@ -16,7 +16,7 @@ NOTE: While these projects should work fine together, there can be some issues i
 
 Now we have the appropriate libraries in the workspace, create a new Android project.
 
-At the time of writing this guide (26-October-2011) KirinJS does not support Fragments (although we hope to support it soon), so we strongly recommend using Android version 2.3.3 or lower for now.
+At the time of writing this guide (26-October-2011) Kirin does not support Fragments (although we hope to support it soon), so we strongly recommend using Android version 2.3.3 or lower for now.
 
 Right click the project once it's been created and add the Kirin library to your project (Performed in the Android tab on the project preferences screen). You only need to add the Kirin-lib, DON'T  import the Facebook-SDK library.
 
@@ -84,7 +84,7 @@ to something relevant to your project, but it should contain no spaces
 
     export PROJECT_NAME=example-project
 
-The build script is used to set up some environment variables used in the main KirinJS build script.
+The build script is used to set up some environment variables used in the main Kirin build script.
 In the Javascript Project, the scripts directory is where the javascript code will live.
 
 A Javascript module per Activity
@@ -93,7 +93,7 @@ To start with let's create `ExampleProjectScreen.js` in the scripts directory. W
 
     defineModule("ExampleProjectScreen", function(require, exports) {
     
-        var strings = ["KirinJS", "says", "hello", "world"];
+        var strings = ["Kirin", "says", "hello", "world"];
         var counter = strings.length;
         var kirin = require("kirin");
     
@@ -118,7 +118,7 @@ A breakdown of this code is as follows:
 
     defineModule("ExampleProjectScreen", function(require, exports) {
 
-KirinJS is made up of several modules, here we define a module which will be what we use to determine the logic for the screen. 
+Kirin is made up of several modules, here we define a module which will be what we use to determine the logic for the screen. 
 
 The `function(require, exports) { ` is the method for using other modules in your javascript as well as exposing methods to code outside of the module.
 
