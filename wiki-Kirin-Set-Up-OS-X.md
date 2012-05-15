@@ -84,15 +84,18 @@ Enter: Your company name: Acme Inc
 
 Now you've generated a kirin project. 
 
-You can open the iOS version of it from the command line: 
+You may want to have a look around the directory structure in `Finder`.
+````bash
+open ~/workspaces/MyFirstKirinApp
+````
+however, you're probably more keen to open XCode: 
 ````bash
 open ~/workspaces/MyFirstKirinApp/platforms/ios/MyApp.xcodeproj
 ````
 
-Though you may want to have a look around the directory structure in `Finder`.
-````bash
-open ~/workspaces/MyFirstKirinApp
-````
+From this screen, you should be able to run the app.
+
+
 
 
 
