@@ -37,17 +37,18 @@ You should now be able to change directory into the ``kirin`` directory.
 cd node_modules/kirin
 ````
 
-### iOS only: 
+## iOS only: 
 Build the static library that your apps will run against.
 ````bash
 cd node_modules/kirin
 npm run-script kirinkit
 ````
-
+### Tell XCode about Kirin
 We'll also need to tell XCode where ``kirin`` is installed. First we should find out ourselves: in the same terminal window, type:
 
 ````bash
-pwd
+export KIRIN_HOME=`pwd`
+echo $KIRIN_HOME
 ````
 
 This should give a path like: 
@@ -58,6 +59,40 @@ This should give a path like:
 Fire up XCode, and go to Preferences, and find the Locations tab. In my version, it looks a like this: 
 
 ![XCode->Preferences->Locations->SoureTrees](screenshots/kirin_home-in-xcode.png)
+
+You now need to add an entry for `KIRIN_HOME` as the path you got from the `pwd` command above.
+
+### Create your first Kirin app
+Back at the command line, you can use a command called `kirin-create` to make a new app project:
+
+````bash
+./bin/kirin-create app ~/workspaces/MyFirstKirinApp
+````
+
+This will ask a number of questions, but once you're done, it should give you a working app in both Android and iOS.
+
+Here are the questions, and the replies I gave:
+
+````bash
+Enter: Project Name: MyApp   
+Enter: A short description about the project: My First Kirin App    
+Enter: The reverse domain name of your organization: com.example.kirin.demo
+Enter: Short Project Name: firstapp
+Enter: Prefix for all classes: KA 
+Enter: Your company name: Acme Inc
+````
+
+Now you've generated a kirin project. 
+
+You can open the iOS version of it from the command line: 
+````bash
+open ~/workspaces/MyFirstKirinApp/platforms/ios/MyApp.xcodeproj
+````
+
+Though you may want to have a look around the directory structure in `Finder`.
+````bash
+open ~/workspaces/MyFirstKirinApp
+````
 
 
 
