@@ -6,9 +6,9 @@ Follow the twitter account for more info: [@KirinJS](http://www.twitter.com/Kiri
 
 Install Guides
 --------------
- * [Mac OSX](wiki/Kirin-Set-Up-OS-X)
+ * [Mac OSX](Kirin-Set-Up-OS-X)
 
 Demo guides
 -----------
  * Hello Kirin 
-   * [Hello Kirin on Android](wiki/Developing-for-Android-with-Kirin)
+   * [Hello Kirin on Android](Developing-for-Android-with-Kirin)
