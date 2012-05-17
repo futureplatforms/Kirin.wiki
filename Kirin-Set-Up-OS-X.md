@@ -10,22 +10,22 @@ Installation and building relies heavily on [node.js](http://nodejs.org). Thankf
 Go to [nodejs.org](http://nodejs.org) and install the package that's right for your computer.
 
 ### Android SDK
-Install the Android SDK, following [instructions provided by Google](http://developer.android.com/sdk/installing.html).
+Install the Android SDK, following the [instructions provided by Google](http://developer.android.com/sdk/installing.html).
 
 ### XCode with the iOS SDK
 Install XCode [from the AppStore](http://itunes.apple.com/us/app/xcode/id497799835?mt=12). Unfortunately, this is Lion only. Kirin may run on other versions of XCode, but it is untested.
 
 ## Installing kirin
-This is designed to be as simple as possible, although it does require a command line. 
+This is designed to be as simple as possible, although it does require a bit of command line jiggery. 
 
-In a Terminal.app, type:
+Open a terminal and enter these commands:
 
 ````bash
 cd
 npm install kirin
 ````
 
-NPM is the Node Package Manager. It comes with node.js, and is full of win.
+NPM is the Node Package Manager. It comes with node.js and is full of win.
 
 Kirin has been designed to run from within your home directory: 
  * It will put a kirin in a directory called ``node_modules``.
@@ -87,9 +87,15 @@ however, you're probably more keen to open XCode:
 open ~/workspaces/MyFirstKirinApp/platforms/ios/MyApp.xcodeproj
 ````
 
-Select iPhone 5.1 Simulator from the device menu to the right of the Run/Stop buttons or attach a suitable iOS device to you computer and select iOS Device from this menu.
+Select iPhone 5.1 Simulator from the device menu to the right of the Run/Stop buttons.
 
-Hit Run. Et Voila.
+Hit Run and XCode will build the app and then launch the iOS emulator. A few seconds later you should see this:
+
+![Demo App Screenshot](screenshots/kirin_demo_app.png)
+
+
+
+
 
 
 
