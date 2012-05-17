@@ -7,7 +7,7 @@ As an introduction to what Kirin is and why, there is [a short presentation on S
 Follow the twitter account for more info: [@KirinJS](http://www.twitter.com/KirinJS)
 
 # Install Guides
- * [Mac OSX](Kirin-Set-Up-OS-X)
+ * [Mac OSX](wiki/Kirin-Set-Up-OS-X)
 
 # Development
 
