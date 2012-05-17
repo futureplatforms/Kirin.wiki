@@ -31,38 +31,32 @@ Kirin has been designed to run from within your home directory:
  * It will put a kirin in a directory called ``node_modules``.
  * it will put a script called `kirin-build` in a `bin` directory in your home directory.
 
+The installation process will end with something like this: 
+
+````bash
+Now tell Eclipse and XCode that KIRIN_HOME = /Users/james/node_modules/kirin
+````
+
+### iOS only: 
 You should now be able to change directory into the ``kirin`` directory.
 
 ````bash
 cd node_modules/kirin
 ````
 
-## iOS only: 
 Build the static library that your apps will run against.
 ````bash
 cd node_modules/kirin
 npm run-script kirinkit
 ````
-### Tell XCode about Kirin
-We'll also need to tell XCode where ``kirin`` is installed. First we should find out ourselves: in the same terminal window, type:
-
-````bash
-export KIRIN_HOME=`pwd`
-echo $KIRIN_HOME
-````
-
-This should give a path like: 
-````bash
-/Users/james/node_modules/kirin
-````
-
+## Tell XCode about Kirin
 Fire up XCode, and go to Preferences, and find the Locations tab. In my version, it looks a like this: 
 
 ![XCode->Preferences->Locations->SoureTrees](screenshots/kirin_home-in-xcode.png)
 
 You now need to add an entry for `KIRIN_HOME` as the path you got from the `pwd` command above.
 
-### Create your first Kirin app
+## Create your first Kirin app
 Back at the command line, you can use a command called `kirin-create` to make a new app project:
 
 ````bash
