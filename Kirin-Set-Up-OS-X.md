@@ -1,5 +1,5 @@
 ## Installation of dependencies
-You will need to install at least one of the SDKs that kirin provides for, but kirin is designed to not depend on having everything installed.
+You will need to install at least one of the SDKs that kirin provides for, but it is designed to not depend on having everything installed.
 
 Installation of the platform SDKs is out of scope for this document but provided below are links to the relevant documentation.
 
