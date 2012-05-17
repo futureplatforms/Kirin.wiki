@@ -7,7 +7,7 @@ As an introduction to what Kirin is and why, there is [a short presentation on S
 Follow the twitter account for more info: [@KirinJS](http://www.twitter.com/KirinJS)
 
 # Install Guides
- * [Mac OSX](wiki/Kirin-Set-Up-OS-X)
+ * [Mac OSX](Kirin-Set-Up-OS-X)
 
 # Development
 
@@ -17,7 +17,3 @@ Follow the twitter account for more info: [@KirinJS](http://www.twitter.com/Kiri
  * [For iOS Developers](Development-with-iOS) 
  * [For Android Developers](Development-with-Android)
 
-Examples
------------
-   * Hello Kirin 
-   * [Hello Kirin on Android](wiki/Developing-for-Android-with-Kirin)
