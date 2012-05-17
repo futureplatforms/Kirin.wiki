@@ -1,31 +1,31 @@
-## Installation
+## Installation of dependencies
+You will need to install at least one of the SDKs that kirin provides for, but it is designed to not depend on having everything installed.
+
+Installation of the platform SDKs is out of scope for this document but provided below are links to the relevant documentation.
+
+### Node.js
+
 Installation and building relies heavily on [node.js](http://nodejs.org). Thankfully, this is relatively easy to install.
 
-### Installation of dependencies
-You will need to install at least one of the SDKs that kirin provides for, but kirin is designed to not depend on having everything installed.
-
-Installation for the platform SDKs is out of scope for this document, but provided below are links to the relevant documentation.
-
-#### Node.js
-Go to http://nodejs.org and install the package that's right for your computer.
+Go to [nodejs.org](http://nodejs.org) and install the package that's right for your computer.
 
 ### Android SDK
-Install the Android SDK, following [instructions provided by Google](http://developer.android.com/sdk/installing.html).
+Install the Android SDK, following the [instructions provided by Google](http://developer.android.com/sdk/installing.html).
 
 ### XCode with the iOS SDK
-Install [XCode from the AppStore](http://itunes.apple.com/us/app/xcode/id497799835?mt=12). Unfortunately, this is Lion only. Kirin may run on other versions of XCode, but it is untested.
+Install XCode [from the AppStore](http://itunes.apple.com/us/app/xcode/id497799835?mt=12). Unfortunately, this is Lion only. Kirin may run on other versions of XCode, but it is untested.
 
-## Installing Kirin
-This is designed to be as simple as possible, although it does require a command line. 
+## Installing kirin
+This is designed to be as simple as possible, although it does require a bit of command line jiggery. 
 
-In a Terminal.app, type:
+Open a terminal and enter these commands:
 
 ````bash
 cd
 npm install kirin
 ````
 
-NPM is the Node Package Manager. It comes with node.js, and is full of win.
+NPM is the Node Package Manager. It comes with node.js and is full of win.
 
 Kirin has been designed to run from within your home directory: 
  * It will put a kirin in a directory called ``node_modules``.
@@ -50,11 +50,11 @@ cd node_modules/kirin
 npm run-script kirinkit
 ````
 ## Tell XCode about Kirin
-Fire up XCode, and go to Preferences, and find the Locations tab. In my version, it looks a like this: 
+Fire up XCode and go to Preferences, select Locations and then the SourceTrees tab. In my version, it looks like this: 
 
-![XCode->Preferences->Locations->SoureTrees](screenshots/kirin_home-in-xcode.png)
+![XCode->Preferences->Locations->SourceTrees](screenshots/kirin_home-in-xcode.png)
 
-You now need to add an entry for `KIRIN_HOME` as the path you got from the `pwd` command above.
+You now need to add an entry for `KIRIN_HOME` with the Kirin installation path you chose previously
 
 ## Create your first Kirin app
 Back at the command line, you can use a command called `kirin-create` to make a new app project:
@@ -87,7 +87,14 @@ however, you're probably more keen to open XCode:
 open ~/workspaces/MyFirstKirinApp/platforms/ios/MyApp.xcodeproj
 ````
 
-From this screen, you should be able to run the app.
+Select iPhone 5.1 Simulator from the device menu to the right of the Run/Stop buttons.
+
+Hit Run and XCode will build the app and then launch the iOS emulator. A few seconds later you should see this:
+
+![Demo App Screenshot](screenshots/kirin_demo_app.png)
+
+
+
 
 
 
