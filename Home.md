@@ -7,13 +7,12 @@ As an introduction to what Kirin is and why, there is [a short presentation on S
 Follow the twitter account for more info: [@KirinJS](http://www.twitter.com/KirinJS)
 
 # Install Guides
- * [Mac OSX](Kirin-Set-Up-OS-X)
+ * [Mac OSX](/Kirin-Set-Up-OS-X)
 
 # Development
 
- * [Concepts](Development-Concepts)
- * [Starting a Kirin project](Development-create-project)
- * [For Javascript Developers](Development-with-Javascript)
- * [For iOS Developers](Development-with-iOS) 
- * [For Android Developers](Development-with-Android)
-
+ * [Concepts](/Development-Concepts)
+ * [Starting a Kirin project](/Development-create-project)
+ * [For Javascript Developers](/Development-with-Javascript)
+ * [For iOS Developers](/Development-with-iOS) 
+ * [For Android Developers](/Development-with-Android)
