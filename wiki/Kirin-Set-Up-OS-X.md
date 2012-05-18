@@ -7,12 +7,12 @@ Installation of the platform SDKs is out of scope for this document but provided
 
 Installation and building relies heavily on [node.js](http://nodejs.org). Thankfully, this is relatively easy to install.
 
-OR
-
 Go to [nodejs.org](http://nodejs.org) and install the package that's right for your computer.
 
 ### Android SDK
 Install the Android SDK, following the [instructions provided by Google](http://developer.android.com/sdk/installing.html).
+
+OR
 
 Install the ADT plugin for Eclipse and allow it to download the SDK files. See [here](http://developer.android.com/sdk/eclipse-adt.html#preparing) for instructions on how to set up ADT in Eclipse.
 
