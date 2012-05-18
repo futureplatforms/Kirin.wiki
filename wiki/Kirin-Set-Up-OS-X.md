@@ -12,6 +12,8 @@ Go to [nodejs.org](http://nodejs.org) and install the package that's right for y
 ### Android SDK
 Install the Android SDK, following the [instructions provided by Google](http://developer.android.com/sdk/installing.html).
 
+Install the ADT plugin for Eclipse and allow it to download the SDK files. See [here](http://developer.android.com/sdk/eclipse-adt.html#preparing) for instructions on how to set up ADT in Eclipse.
+
 ### XCode with the iOS SDK
 Install XCode [from the AppStore](http://itunes.apple.com/us/app/xcode/id497799835?mt=12). Unfortunately, this is Lion only. Kirin may run on other versions of XCode, but it is untested.
 
