@@ -13,6 +13,6 @@ Follow the twitter account for more info: [@KirinJS](http://www.twitter.com/Kiri
 
  * [Concepts](wiki/Development-Concepts)
  * [Starting a Kirin project](wiki/Creating-your-first-Kirin-app)
- * [For Javascript Developers](Development-with-Javascript)
+ * [For Javascript Developers](wiki/For-Javascript-Developers)
  * [For iOS Developers](Development-with-iOS) 
  * [For Android Developers](Development-with-Android)
