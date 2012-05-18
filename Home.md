@@ -12,7 +12,7 @@ Follow the twitter account for more info: [@KirinJS](http://www.twitter.com/Kiri
 # Development
 
  * [Concepts](wiki/Development-Concepts)
- * [Starting a Kirin project](Development-create-project)
+ * [Starting a Kirin project](wiki/Creating-your-first-Kirin-app)
  * [For Javascript Developers](Development-with-Javascript)
  * [For iOS Developers](Development-with-iOS) 
  * [For Android Developers](Development-with-Android)
