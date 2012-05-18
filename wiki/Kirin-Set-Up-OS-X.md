@@ -70,4 +70,4 @@ Instead, find `$KIRIN_HOME/platforms/android`:
 
 ![Importing from /Users/james/node_modules/kirin/platforms/android](screenshots/import_kirin_into_eclipse.png)
 
-You are now ready to create, build and run [your first Kirin app](wiki/Creating-your-first-Kirin-app).
+You are now ready to create, build and run [your first Kirin app](Creating-your-first-Kirin-app).
