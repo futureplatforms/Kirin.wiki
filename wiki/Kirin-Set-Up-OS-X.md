@@ -7,6 +7,8 @@ Installation of the platform SDKs is out of scope for this document but provided
 
 Installation and building relies heavily on [node.js](http://nodejs.org). Thankfully, this is relatively easy to install.
 
+OR
+
 Go to [nodejs.org](http://nodejs.org) and install the package that's right for your computer.
 
 ### Android SDK
