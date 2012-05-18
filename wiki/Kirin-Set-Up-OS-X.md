@@ -134,6 +134,7 @@ Within the Android project, there are two `.launch` files. You can use these to 
 
 Once you launch the Run  you should be confronted with an emulator:
 
+![Finally, it's on Android](screenshots/kirin_demo_app_on_android.png)
 
 
 
