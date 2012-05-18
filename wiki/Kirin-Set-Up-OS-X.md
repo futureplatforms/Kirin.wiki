@@ -68,7 +68,9 @@ It will ask you for a root directory where you want it to look for projects. If 
 
 Instead, find `$KIRIN_HOME/platforms/android`:
 
-![Importing kirin-lib into eclipse.](screenshots/import_kirin_into_eclipse.png)
+![Importing from /Users/james/node_modules/kirin/platforms/android](screenshots/import_kirin_into_eclipse.png)
+
+You are now ready to create, build and run your first Kirin app.
 
 # Create your first Kirin app
 Back at the command line, you can use a command called `kirin-create` to make a new app project:
@@ -113,6 +115,25 @@ Hit Run and XCode will build the app and then launch the iOS emulator. A few sec
 ![Demo App Screenshot](screenshots/kirin_demo_app.png)
 
 ### Importing into Eclipse
+Again, you need to import a new project into Eclipse.
+
+![File -> Import -> Import Existing Project into Workspace](screenshots/import_projects_into_eclipse.png)
+
+This time, you need to find the app you've just generated. In this example, this is at `~/workspaces/MyFirstKirinApp/`
+
+![Importing ~/workspaces/MyFirstKirinApp projects into Eclipse](screenshots/import_new_app_into_eclipse.png)
+
+This will import two projects:
+ - the Javascript project. 
+ - the Android project.
+
+You may have to clean the workspace, depending on your Eclipse setup.
+
+Within the Android project, there are two `.launch` files. You can use these to Build the Javascript, and Run the App. In some versions of Eclipse this should already be imported into your launcher menu (the "Play button"). Otherwise, right click on each one in turn and `Run As...`. 
+
+
+Once you launch the Run  you should be confronted with an emulator:
+
 
 
 
