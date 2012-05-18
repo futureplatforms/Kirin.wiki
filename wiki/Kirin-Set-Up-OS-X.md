@@ -37,7 +37,8 @@ The installation process will end with something like this:
 Now tell Eclipse and XCode that KIRIN_HOME = /Users/james/node_modules/kirin
 ````
 
-### iOS only: 
+# Preparing your developement environment
+## XCode 
 You should now be able to change directory into the ``kirin`` directory.
 
 ````bash
@@ -56,11 +57,24 @@ Fire up XCode and go to Preferences, select Locations and then the SourceTrees t
 
 You now need to add an entry for `KIRIN_HOME` with the Kirin installation path you chose previously
 
-## Create your first Kirin app
+## Eclipse
+Open up Eclipse, and import the `Kirin-Lib` project.
+
+You can do this by going to File -> Import -> Import Existing Project into Workspace.
+
+![File -> Import -> Import Existing Project into Workspace](screenshots/import_projects_into_eclipse.png)
+
+It will ask you for a root directory where you want it to look for projects. If you give it the value known as `$KIRIN_HOME`, you see lots of projects.
+
+Instead, find `$KIRIN_HOME/platforms/android`:
+
+![Importing kirin-lib into eclipse.](screenshots/import_kirin_into_eclipse.png)
+
+# Create your first Kirin app
 Back at the command line, you can use a command called `kirin-create` to make a new app project:
 
 ````bash
-./bin/kirin-create app ~/workspaces/MyFirstKirinApp
+./bin/kirin-create.js app ~/workspaces/MyFirstKirinApp
 ````
 
 This will ask a number of questions, but once you're done, it should give you a working app in both Android and iOS.
@@ -83,6 +97,11 @@ You may want to have a look around the directory structure in `Finder`.
 open ~/workspaces/MyFirstKirinApp
 ````
 however, you're probably more keen to open XCode: 
+
+### Importing into XCode
+You can open XCode and open the `xcodeproj` file as usual, and it will import.
+
+If you're already on the command line, following along from above, you can type:
 ````bash
 open ~/workspaces/MyFirstKirinApp/platforms/ios/MyApp.xcodeproj
 ````
@@ -93,6 +112,7 @@ Hit Run and XCode will build the app and then launch the iOS emulator. A few sec
 
 ![Demo App Screenshot](screenshots/kirin_demo_app.png)
 
+### Importing into Eclipse
 
 
 
