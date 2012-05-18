@@ -37,7 +37,7 @@ The installation process will end with something like this:
 Now tell Eclipse and XCode that KIRIN_HOME = /Users/james/node_modules/kirin
 ````
 
-# Preparing your developement environment
+# Preparing your development environment
 ## XCode 
 You should now be able to change directory into the ``kirin`` directory.
 
