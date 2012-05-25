@@ -57,20 +57,20 @@ module.exports = {
     classes: {
         "Settings": {
             implementedBy: "javascript",
-            docs: "mergeOrOverwrite and resetEnviroment is called at onLoad() time"
+            docs: "mergeOrOverwrite and resetEnviroment is called at onLoad() time",
             methods: {
-                mergeOrOverwrite: [latestNativePreferences : "object"],
-                resetEnvironment: [],
+                mergeOrOverwrite: [{latestNativePreferences : "object"}],
+                resetEnvironment: []
             }
         },
         "SettingsBackend": {
             implementedBy: "native",
             docs: "Called in response to a settings.commit()",
             methods: {
-                "writeStoreWithContents:andDeletes:": [{contents: "object"}, {deletes: "array"}],
+                "writeStoreWithContents:andDeletes:": [{contents: "object"}, {deletes: "array"}]
             }
         }
-    }    
+    }
 };
 ```
 
