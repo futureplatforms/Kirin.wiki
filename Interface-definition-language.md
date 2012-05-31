@@ -17,6 +17,7 @@ Edit the `package.json` file to include a `kirin` object (this is probably alrea
     "directories": ["shared"]
   }
 }
+```
 
 Then place the `*.idl.js` files inside the `idl` directory.
 
