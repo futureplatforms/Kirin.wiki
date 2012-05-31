@@ -3,7 +3,7 @@ Kirin tries hard to not get in the way. However, there are a number of principle
 
  * Each screen has two parts.
    * a native UI component, such as a `UIViewController` or `android.app.Acitivity` which draws pixels on the screen and catches events from the user. This is largely referred as the `Screen`.
-    * a Javascript component which feeds the `Screen` data and acts upon events fed to it by the `Screen`. This is referred to as the `Presenter Module` or more simply: the `Module`.
+    * a Javascript component which feeds the `Screen` data and acts upon events fed to it by the `Screen`. This is referred to as the `Screen Module` or more simply: the `Module`.
  * The lifecycle of the Javascript `Module` is driven by the `Screen`.
  * Every line of native code needs to be ported. This encourages you to minimize the complexity of the native code and push it into the Javascript.
  * The Javascript doesn't know what device it's on. This encourages you to have fewer fatter calls to the `Screen` and let the `Screen` display it in the manner it knows how too, and discourages over-fitting of the Javascript Module to the platform it's on.
@@ -54,10 +54,47 @@ This executes code approximately equivalent to:
 ```javascript
     require("MyModule").onConfirmValue(123, "new value");
 ```
-This is a fairly low-tech way of calling Javascript, but is clear and understandable. Unfortunately it isn't very type-safe either, though more on this [later](TODO Documentation). 
-
+This is a fairly low-tech way of calling Javascript, but is clear and understandable.
 
 There are many types of `KirinHelpers` which correspond to the native object that you want to bind to Javascript. The `KirinScreenHelper` is the one a new app developer is most likely to start with.
+
+### Type safety
+ * It is possible to arrange it so that the Javascript is achieved through generated proxy objects, which conform to a protocol. This is done via the `kirinHelper`, or through the screen's convenience super class (`KirinUIViewController` or `KirinActivity`).
+
+Declare the screen's interface, that will be implemented by a Java object.
+```java
+public interface IMyScreen {
+  void displayTitle(String title);
+}
+```
+
+
+Define the screen module's interface that will be implemented by a Javascript object.
+```java
+public interface IMyScreenModule {
+  void onConfirmValue(int id, String newValue);
+}
+```
+
+In the `Activity` code, assume that we've wired up `onButtonClick` to be called in response to a button click.
+```java
+public class MyScreenActivity extends KirinActivity implements IMyScreen {
+
+  private IMyScreenModule mScreenModule;
+
+  public onCreate() {
+    super.onCreate();
+    mScreenModule = bindScreen("MyModule", IMyScreenModule.class);
+  }
+
+  public onButtonClick() {
+    // this is actually calling Javascript.
+    mScreenModule.onConfirmValue(123, "new value");
+  }
+}
+```
+
+We can ease the burden of producing the interface and protocol files in sync, by using Kirin's [Interface Definition Language](Interface Definition Language).
 
 ## Javascript 
 The Javascript environment is deliberately sparse; Kirin provides an implementation of [CommonJS/Modules](http://stackoverflow.com/questions/4281436/where-are-the-commonjs-modules#4281473) which is a way of providing per-file modularity. Other implementations of CommonJS Modules include: [node.js](http://nodejs.org), [Couch DB](http://couchdb.apache.org/). Kirin's implementation is provided by James Halliday's excellent [browserify](https://github.com/substack/node-browserify).
