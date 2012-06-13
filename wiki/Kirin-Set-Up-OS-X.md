@@ -51,7 +51,6 @@ cd node_modules/kirin
 
 Build the static library that your apps will run against.
 ````bash
-cd node_modules/kirin
 npm run-script kirinkit
 ````
 ## Tell XCode about Kirin
