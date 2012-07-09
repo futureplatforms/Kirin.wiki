@@ -58,13 +58,7 @@ Fire up XCode and go to Preferences, select Locations and then the SourceTrees t
 
 ![XCode->Preferences->Locations->SourceTrees](screenshots/kirin_home-in-xcode.png)
 
-You now need to add an entry for `KIRIN_HOME` with the Kirin subfolder of the Kirin installation path you chose previously.  E.g. `/Users/coolio/Documents/workspace/Kirin/Kirin`
-
-## Tell XCode about node
-In the same screen you also need to inform xcode of the whereabouts of Node JS
-
-Add an entry called `NODE` with the path, find this by running `which node` in a terminal, on my machine it is `/usr/local/bin/node`
-
+You now need to add an entry for `KIRIN_HOME` with the Kirin installation path you chose previously
 
 ## Eclipse
 Open up Eclipse, and import the `Kirin-Lib` project.
