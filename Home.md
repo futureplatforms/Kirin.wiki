@@ -1,32 +1,38 @@
-# Motivation
-Kirin is a set of tools to help writing beautiful mobile apps with Javascript.
+# Kirin introduction
 
-We take the view that the problem of providing Javascript APIs that allow building with a native UI toolkit is difficult to solve – the API surface is so large that any wrapper around the native toolkit will always be playing catch up with the native API.
+If you're building a mobile app of any complexity which you want to run on more than one
+platform, you should consider Kirin.
 
-From this, we see that the problem of providing Javascript APIs that abstract over two or more UI toolkits is intractable. 
+## What is it?
 
-Instead, Kirin steps away from this problem altogether, and encourages the development of UIs with native code and the business logic only to be written in Javascript.
+Kirin allows you to create code libraries in Java and use them on any supported platform.
+Currently the supported targets are iOS, Android, and the Windows ecosystem including both HTML/Javascript and XAML/C# apps for Windows Phone 8, Windows 8 and Xbox One.
 
-To this end, Kirin provides tools in two areas:
+Kirin uses Google Web Toolkit to compile Java into Javascript, and provides a structured means of invoking
+methods on your library from iOS and Windows platforms.  Your code actually runs in an
+invisible webview.  Kirin does its best to abstract this from you, so your library 
+can be integrated into your app as seamlessly as possible. 
 
- * providing a super-simple method calling mechanism between Javascript and native. This is variously referred to as "an FFI (Foreign Function Interface", "the bridge", "the lipid bilayer" or "the keyhole".
- * a number of APIs to access the device.
- * a Javascript environment, not unlike node.js.
+##Features
+Kirin provides abstractions over native device APIs so they can be accessed in a platform-independent way.  
 
- * a way of adding re-usable native components which either have no user-interface (e.g. database access) or take over the whole screen e.g. addressbook integration) is also provided.
+It's also very easy to add support for new services which may become available, or in fact any code library you may wish to use on your native platform.
 
-## Kirin on the interweb
-A further introduction to what Kirin is and why, there is [a short presentation on Slideshare](http://www.slideshare.net/jhugman/make-cross-platform-apps-that-suck-less).
+Currently the following APIs are provided: 
 
-Follow the twitter account for more info: [@KirinJS](http://www.twitter.com/KirinJS)
+| | iOS | Android | Windows XAML/C# | Windows HTML/JS |
+|-|-|-|-|-|
+|Networking |✓|✓|✓|✓|
+|SQLite Database |✓|✓|✓||
+|Key/value setting persistence |✓|✓|✓|✓|
+|Local Notifications |✓|✓|||
+|GPS |✓|✓|✓||
+|Facebook |✓|✓|||
+|JSON parsing |✓|✓|✓|✓|
+|XML parsing |✓|✓|✓|✓|
+|Calendar event creation |✓|✓|||
 
-# Install Guides
- * [Mac OSX](wiki/Kirin-Set-Up-OS-X)
+##Getting started
+You can clone this Git repo and build Kirin yourself, however Kirin is also soon to be available on Maven.
 
-# Development
 
- * [Concepts](wiki/Development-Concepts)
- * [Starting a Kirin project](wiki/Creating-your-first-Kirin-app)
- * [For Javascript Developers](wiki/For-Javascript-Developers)
- * [For iOS Developers](wiki/For-iOS-Developers) 
- * [For Android Developers](wiki/For-Android-Developers)
