@@ -2,8 +2,7 @@
 
 ## Introduction
 
-This library can be used to build XAML/C# based Windows Phone 8 and Windows 8 Store apps 
-(Currently NOT HTML/Javascript).
+This library can be used to build HTML/JS or XAML/C# based Windows Phone 8 and Windows 8 Store apps.
 
 The WP8 project should be considered the "reference" or "master" of these two.
 
