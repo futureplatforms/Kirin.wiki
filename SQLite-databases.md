@@ -70,7 +70,7 @@ This executes a batch of SQL statements.  This can be loaded from a text file.  
     
 Files like this should be loaded into a string and executed using `Transaction.execBatchUpdate()`.
 
-For details on loading text files within Kirin, see [RESOURCE-ACCESS](08-RESOURCE-ACCESS.md). 
+For details on loading text files within Kirin, see [Resource access](https://github.com/futureplatforms/Kirin/wiki/Resource-access). 
 
 ###Rowset query
 This executes a `SELECT` and returns the results to Kirin code as a `RowSet` object.  There is currently ONE native to Kirin method call per row in the set.  
